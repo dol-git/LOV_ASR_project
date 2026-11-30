@@ -16,12 +16,12 @@ sensory core and its signaling regions?
 |---|---|---|
 | ASR and construct design | Candidate selection and six construct designs completed | [Construct design](results/construct_design/README.md) |
 | Experimental characterization | AsLOV2 characterization ongoing; mutation validation in preparation | [Project status](docs/project_status.md) |
-| Structural MD | Historical WT/Anc HMR analysis and rebuilt WT157 comparisons available; mutant screening ongoing | [Analysis guide](analysis/README.md) |
+| Structural MD | Historical WT/Anc HMR and rebuilt WT157 reference work documented. Production complete for all nine mutant systems | [Analysis guide](analysis/README.md) |
 | Exploratory gREST | Exchange diagnostics reviewed; structural convergence unconfirmed | [gREST review](docs/grest_analysis.md) |
 
-The latest documented mutant analysis covers four single-trajectory systems as
-of October 30, 2026. Detailed run conditions and evidence limits are in the
-[status record](docs/project_status.md).
+Local production records available by November 4, 2026 confirm one 10 ns run
+for each of the nine mutant systems. Run conditions and interpretation limits
+are documented in the [project status](docs/project_status.md#mutant-md-record).
 
 ## Repository Usage
 

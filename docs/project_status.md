@@ -1,6 +1,6 @@
 # Project Status
 
-Updated November 13, 2026.
+Updated November 30, 2026.
 
 | Area | Documented progress | Remaining work |
 |---|---|---|
@@ -8,22 +8,25 @@ Updated November 13, 2026.
 | Construct design | Six extant/ancestral constructs prepared across AsLOV2, YtvA and EL222 | Maintain construct-to-tree and reference-boundary correspondence |
 | Experiments | Expression, purification and spectroscopy pursued for the AsLOV2 pair; mutation validation in preparation | Controlled mutant characterization and replicate measurements |
 | Historical HMR | One WT and one Anc 10 ns production trajectory analyzed | Independent repeats and mapping validation |
-| WT157 and mutant MD | Rebuilt WT157 comparison and mutant screening initiated | Matched-protocol comparisons and repeat sampling |
+| WT157 and mutant MD | Rebuilt WT157 reference documented. Production complete for all nine mutant systems | Matched-protocol comparisons and repeat sampling |
 | gREST | Four-replica 50 ns exchange set per system and earlier 10 ns pilot reviewed | Structural convergence assessment |
 
 ## Mutant MD record
 
-The October 30, 2026 analysis report documents four completed systems from a
-planned nine-model set. Each contains one 10 ns production trajectory and 1,000
-stored frames. Later completion status has not been established in this record.
-The source report was reviewed; underlying trajectories were not reanalyzed for
-this documentation revision.
+The October 30, 2026 analysis report covered four systems. The local
+production records available by November 4, 2026 confirm completion for all
+nine mutant systems. Each system has one 10 ns production run. The logs
+reached the planned 2,500,000 steps, the trajectory headers recorded 1,000
+stored frames per run, and final restart files were present. This update
+uses existing execution records and file metadata.
 
-The reported mutant runs used engine HMR with a 4 fs timestep. Their existing
-WT157 reference used non-HMR dynamics with a 2.5 fs timestep. Protocol differences
-and single-run sampling limit attribution of observed differences to mutations.
-Historical WT144, rebuilt WT157 and Anc157 must be distinguished by construct,
-residue mapping, starting coordinates and simulation protocol.
+The mutant runs used engine HMR with a 4 fs timestep. The rebuilt WT157
+reference used non-HMR dynamics with a 2.5 fs timestep. This protocol
+difference and single-run sampling limit attribution of observed differences
+to mutations. Historical WT144, rebuilt WT157 and Anc157 differ in construct
+boundaries, residue mapping, starting coordinates or simulation protocol.
+Independent repeats and matched protocols are needed to assess
+reproducibility and mutation effects. Equilibrium sampling remains unverified.
 
 ## Interpretation and evidence
 
