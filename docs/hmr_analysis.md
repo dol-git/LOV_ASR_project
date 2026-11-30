@@ -134,3 +134,18 @@ layout and input manifests; do not run in the preserved source workspace.
 The older core100 transform-generation pipeline and private inputs are not
 included. Fresh-clone execution is therefore intentionally incomplete. Package
 installation, MD execution and regeneration were outside this update.
+
+## Mutant MD and WT157 reference
+
+The mutant simulations used engine HMR with a 4 fs timestep. The rebuilt
+WT157 reference used a 2.5 fs timestep without HMR. Protocol differences
+and single-run sampling limit attribution of structural differences to
+mutations. Track construct boundaries, residue mapping, starting coordinates
+and simulation protocol when comparing historical WT144, rebuilt WT157 and
+Anc157. Assess reproducibility with independent repeats under matched
+protocols. Equilibrium sampling remains unverified.
+
+Stored frames and time blocks are correlated observations. Structural metrics
+describe the sampled trajectories. Fixed Cys–flavin adduct models do not
+sample chemical cleavage or the reaction transition state. Structural metrics
+alone cannot quantify contributions to activation enthalpy or entropy.

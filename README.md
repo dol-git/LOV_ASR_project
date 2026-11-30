@@ -19,9 +19,9 @@ sensory core and its signaling regions?
 | Structural MD | Historical WT/Anc HMR and rebuilt WT157 reference work documented. Production complete for all nine mutant systems | [Analysis guide](analysis/README.md) |
 | Exploratory gREST | Exchange diagnostics reviewed; structural convergence unconfirmed | [gREST review](docs/grest_analysis.md) |
 
-Local production records available by November 4, 2026 confirm one 10 ns run
-for each of the nine mutant systems. Run conditions and interpretation limits
-are documented in the [project status](docs/project_status.md#mutant-md-record).
+Production records available by November 4, 2026 confirm completion of all
+nine mutant MD simulations (10 ns each, 90 ns total). See the
+[project status](docs/project_status.md#mutant-md-record).
 
 ## Repository Usage
 
@@ -104,10 +104,6 @@ Restore those inputs before execution. Several historical scripts execute work
 on import. Initial sequence-collection provenance, database releases and some
 run/build records remain to be consolidated.
 
-ASR and structure prediction generate experimentally testable candidates.
-Contact and fluctuation analyses describe sampled structures; their contribution
-to activation thermodynamics remains unquantified. Historical WT/Anc HMR uses
-one confirmed run per system. Replicate simulations and matched conditions are
-required for stronger comparisons. See the [methods](docs/hmr_analysis.md).
+MD interpretation limits are documented in the [HMR methods](docs/hmr_analysis.md).
 
 Public content follows the [release scope](docs/public_release_scope.md).
