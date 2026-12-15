@@ -1,0 +1,65 @@
+# GPU equilibration/production PREPARED ONLY; no local dynamics
+# Offline HMR PSF already has ratio3/XH1=2 masses; engine HMR=NO avoids double application.
+[INPUT]
+topfile = ../shared/forcefield/top_all36_prot.rtf
+parfile = ../shared/forcefield/par_all36m_prot.prm, ../shared/forcefield/par_all36_cgenff.prm
+strfile = ../shared/forcefield/toppar_water_ions.str, ../shared/forcefield/fmc-alltoppar-09072026_port.str, ../shared/forcefield/fmc_missing_dihedrals_review_candidate.str
+psffile = system/system_normal.psf
+pdbfile = system/minimized.pdb
+rstfile = restarts/eq2_latest.rst
+
+[OUTPUT]
+dcdfile = trajectories/eq3.dcd
+rstfile = restarts/eq3_latest.rst
+
+[ENERGY]
+forcefield = CHARMM
+electrostatic = PME
+switchdist = 10.0
+cutoffdist = 12.0
+pairlistdist = 13.5
+vdw_force_switch = YES
+nonbond_kernel = GPU
+
+[DYNAMICS]
+integrator = VRES
+nsteps = 20000
+timestep = 0.004
+initial_time = 100.0
+iseed = -1
+eneout_period = 400
+crdout_period = 400
+rstout_period = 20000
+nbupdate_period = 10
+hydrogen_mr = YES
+hmr_target = solute
+hmr_ratio_xh1 = 2.0
+hmr_ratio = 3.0
+elec_long_period = 2
+thermostat_period = 10
+barostat_period = 10
+
+[CONSTRAINTS]
+rigid_bond = YES
+fast_water = YES
+water_model = TIP3
+hydrogen_type = NAME
+shake_iteration = 500
+shake_tolerance = 1.0e-10
+
+[ENSEMBLE]
+ensemble = NPT
+tpcontrol = BUSSI
+temperature = 298.15
+tau_t = 5.0
+pressure = 1.0
+tau_p = 5.0
+group_tp = YES
+
+[BOUNDARY]
+type = PBC
+domain_x = 2
+domain_y = 2
+domain_z = 1
+cell_size_buffer = 0.6
+

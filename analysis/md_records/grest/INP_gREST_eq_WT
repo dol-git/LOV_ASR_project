@@ -1,0 +1,65 @@
+[INPUT]
+topfile = ../toppar/top_all36_prot.rtf
+parfile = ../toppar/par_all36m_prot.prm, ../toppar/par_all36_cgenff.prm
+strfile = ../toppar/toppar_water_ions.str, ../toppar/fmc-alltoppar-09072026_port.str
+psffile = ../input/ionized_fmc.psf
+pdbfile = ../input/ionized_fmc.pdb
+rstfile = hmr_eq.rst
+
+[OUTPUT]
+dcdfile = grest_eq_50_{}.dcd
+rstfile = grest_eq_50_{}.rst
+remfile = grest_eq_50_{}.rem
+logfile = grest_eq_50_{}.log
+
+[ENERGY]
+forcefield       = CHARMM
+electrostatic    = PME
+switchdist       = 10.0
+cutoffdist       = 12.0
+pairlistdist     = 13.5
+vdw_force_switch = YES
+
+[REMD]
+dimension        = 1
+exchange_period  = 0
+iseed            = 3141592
+
+type1            = REST
+nreplica1        = 4
+parameters1      = 298.15 331.0 365.0 400.0
+select_index1    = 1
+param_type1      = D L
+
+[SELECTION]
+group1           = sid:PROA and rno:120-142
+
+[DYNAMICS]
+integrator        = VVER
+nsteps            = 25000
+timestep          = 0.004
+
+eneout_period     = 250
+crdout_period     = 2500
+rstout_period     = 25000
+
+nbupdate_period   = 10
+elec_long_period  = 2
+thermostat_period = 10
+
+hydrogen_mr       = YES
+hmr_ratio         = 3.0
+hmr_ratio_xh1     = 2.0
+hmr_target        = solute
+
+[CONSTRAINTS]
+rigid_bond        = YES
+
+[ENSEMBLE]
+ensemble          = NVT
+tpcontrol         = BUSSI
+temperature       = 298.15
+group_tp          = YES
+
+[BOUNDARY]
+type              = PBC

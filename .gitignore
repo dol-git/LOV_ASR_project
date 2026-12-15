@@ -1,0 +1,10 @@
+*.dcd
+*.xtc
+*.trr
+*.rst
+*.cpt
+*.chk
+*.log
+*.npy
+*.npz
+__pycache__/

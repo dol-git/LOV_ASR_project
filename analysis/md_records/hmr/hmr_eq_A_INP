@@ -1,0 +1,49 @@
+[INPUT]
+topfile = ../toppar/top_all36_prot.rtf
+parfile = ../toppar/par_all36m_prot.prm, ../toppar/par_all36_cgenff.prm
+strfile = ../toppar/toppar_water_ions.str, ../toppar/fmc-alltoppar-09072026_port.str
+psffile = ../input/ionized_fmc_A.psf
+pdbfile = ../input/ionized_fmc_A.pdb
+rstfile = ../input/eq3_A.rst
+
+[OUTPUT]
+dcdfile = hmr_eq_A.dcd
+rstfile = hmr_eq_A.rst
+
+[ENERGY]
+forcefield       = CHARMM
+electrostatic    = PME
+switchdist       = 10.0
+cutoffdist       = 12.0
+pairlistdist     = 13.5
+vdw_force_switch = YES
+
+[DYNAMICS]
+integrator        = VRES
+nsteps            = 50000
+timestep          = 0.004
+eneout_period     = 250
+crdout_period     = 2500
+rstout_period     = 50000
+nbupdate_period   = 10
+elec_long_period  = 2
+thermostat_period = 10
+barostat_period   = 10
+
+hydrogen_mr       = YES
+hmr_ratio         = 3.0
+hmr_ratio_xh1     = 2.0
+hmr_target        = solute
+
+[CONSTRAINTS]
+rigid_bond        = YES
+
+[ENSEMBLE]
+ensemble          = NPT
+tpcontrol         = BUSSI
+temperature       = 298.15
+pressure          = 1.0
+group_tp          = YES
+
+[BOUNDARY]
+type              = PBC
